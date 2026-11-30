@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-extras` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Removed
+
+- **The `health-icons` set moved to its own pack, [`ichava/icon-sets-healthicons`](https://github.com/ichava/icon-sets-healthicons)** (owner, 2026-11-26: forward only, no alias, as OpenMoji left the emoji pack). Gone from this pack: the 1,552 SVGs under `resources/assets/svg/files/health-icons/`, `resources/assets/svg/licenses/health-icons/`, the **`Set::HEALTH_ICONS` case**, its two labels in `resources/lang/en/icons.php`, its `config.json` category, `upstream.sets` entry and author, and its rows in `SetLicenceTest` and `IconCountTest`. Callers use `ichava/icon-sets-healthicons` instead, which ships every one of those SVGs byte for byte at `<variant>/<category>/<name>`: `ichava/icon-sets-extras::health-icons/blood-bag-outline` is now `ichava/icon-sets-healthicons::outline/blood/blood-bag`, and the old `-filled` (upstream `!`) is `filled/typography/exclamation-point`. An `ichava/icon-sets-extras::health-icons/...` id no longer resolves; hosts re-seed. This pack now ships 42,461 SVGs from 19 sets; the README, composer description, docs, `ATTRIBUTION.md` and the `NoStrayTextNodesTest` floor say so. `tests/Unit/HealthIconsMovedTest.php` fails if the set, its licence directory, config entries, enum case or labels come back.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-extras`.

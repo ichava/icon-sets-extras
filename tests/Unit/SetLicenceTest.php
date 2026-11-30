@@ -27,7 +27,6 @@ function extras_licence_hashes(): array
         'coolicons'    => '35d8a4a8e1793b261198949d213583904b11e3826be8618ae9b9dbc6b70f50cc',
         'eva'          => '4788c563f8871931bce41ede59379a5277ac1a473e289f9100924149ce8bd311',
         'ant-design'   => '5d367fb0a07340571542eb4ee8eb1add62d37b71bad6786a57c2e9a86bf76c70',
-        'health-icons' => 'd36196c6c2b0a983415778adddf81bfe63c51f408e707a36fa2b029d65e92d06',
         'devicon'      => '121194741d4a915b9f5890fdd6dd95121f9b1f816517c792358d72d7c838d664',
         'fluent-emoji' => 'c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383',
         'pepicons'     => 'dbb19cb7bda19afef40f19094a668dfe61375cfd57c49d33c660bdb76676b5c5',
@@ -65,7 +64,6 @@ function extras_licence_files(): array
         'coolicons'    => ['LICENSE'],
         'eva'          => ['LICENSE', 'source.md'],
         'ant-design'   => ['LICENSE', 'source.md'],
-        'health-icons' => ['LICENSE'],
         'devicon'      => ['LICENSE'],
         'fluent-emoji' => ['LICENSE'],
         'pepicons'     => ['LICENSE', 'source.md'],
@@ -84,7 +82,7 @@ function extras_config(): array
 }
 
 it(description: 'ships each set licence unchanged since it was read', closure: function () {
-    expect(extras_licence_hashes())->toHaveCount(20);
+    expect(extras_licence_hashes())->toHaveCount(19);
 
     foreach (extras_licence_hashes() as $set => $hash) {
         $relative = extras_config()['upstream']['sets'][$set]['license']['file'];
@@ -99,7 +97,7 @@ it(description: 'ships each set licence unchanged since it was read', closure: f
 it(description: 'names only bundle-eligible licences', closure: function () {
     $allowed = ['MIT', 'Apache-2.0', 'ISC', 'CC0-1.0', 'CC-BY-3.0', 'CC-BY-4.0'];
     $sets = extras_config()['upstream']['sets'];
-    expect($sets)->toHaveCount(20);
+    expect($sets)->toHaveCount(19);
 
     foreach ($sets as $set => $entry) {
         expect(in_array($entry['license']['spdx'], $allowed, true))->toBeTrue("{$set} is {$entry['license']['spdx']}, which the bundle does not allow");
@@ -119,7 +117,7 @@ it(description: 'credits every set in ATTRIBUTION.md, with author and licence fo
 });
 
 it(description: 'keeps exactly the files a sync writes in each licence directory', closure: function () {
-    expect(extras_licence_files())->toHaveCount(20)
+    expect(extras_licence_files())->toHaveCount(19)
         ->and(array_keys(extras_licence_files()))->toEqualCanonicalizing(array_keys(extras_licence_hashes()));
 
     foreach (extras_licence_files() as $set => $expected) {

@@ -3,7 +3,7 @@
   "package": {
     "name": "ichava/icon-sets-extras",
     "title": "Ichava Extras",
-    "description": "20 smaller open-licence icon, logo and emoji sets in one pack, one directory per set, each under its own licence (MIT, Apache-2.0, CC0-1.0 or CC BY).",
+    "description": "19 smaller open-licence icon, logo and emoji sets in one pack, one directory per set, each under its own licence (MIT, Apache-2.0, CC0-1.0 or CC BY).",
     "keywords": [
       "icons",
       "svg",
@@ -74,11 +74,6 @@
         "name": "Ant UED",
         "role": "Creator -- Ant Design Icons",
         "url": "https://ant.design/components/icon"
-      },
-      {
-        "name": "Resolve to Save Lives and the Health Icons contributors",
-        "role": "Creator -- Health Icons",
-        "url": "https://healthicons.org"
       },
       {
         "name": "konpa and the Devicon contributors",
@@ -212,13 +207,6 @@
           "description": "Ant Design Icons by Ant UED (MIT). 1024×1024, outlined, filled and two-tone.",
           "sets": [
             "ant-design"
-          ]
-        },
-        "health-icons": {
-          "name": "Health Icons",
-          "description": "Health Icons by Resolve to Save Lives and the Health Icons contributors (CC0-1.0). 48×48, outline and filled.",
-          "sets": [
-            "health-icons"
           ]
         },
         "devicon": {
@@ -584,32 +572,6 @@
         "trademarks": false,
         "icons": 848,
         "layout": "inline-svg/{outlined,filled,twotone} flattened to <name>-outlined / -filled / -twotone"
-      },
-      "health-icons": {
-        "name": "Health Icons",
-        "owner": "Resolve to Save Lives and the Health Icons contributors",
-        "homepage": "https://healthicons.org",
-        "repository": "https://github.com/resolvetosavelives/healthicons",
-        "source": {
-          "type": "npm",
-          "package": "healthicons",
-          "source_path": "public/icons/svg"
-        },
-        "current_version": "3.1.0",
-        "ref": "npm healthicons 3.1.0",
-        "version_check_url": "https://registry.npmjs.org/healthicons/latest",
-        "license": {
-          "spdx": "CC0-1.0",
-          "sha256": "d36196c6c2b0a983415778adddf81bfe63c51f408e707a36fa2b029d65e92d06",
-          "checked_at": "2026-11-04",
-          "file": "resources/assets/svg/licenses/health-icons/LICENSE",
-          "read_from": "LICENSE in the npm package (icons CC0-1.0; website code MIT)"
-        },
-        "attribution_required": false,
-        "trademarks": false,
-        "icons": 1552,
-        "layout": "public/icons/svg/{outline,filled}/<category>/<name>.svg flattened to <name>-outline / <name>-filled",
-        "note": "The 24px redraws (filled-24px, outline-24px; 288 each) are not vendored."
       },
       "devicon": {
         "name": "Devicon",

@@ -104,7 +104,7 @@ it(description: 'points metadata.homepage at a page, never at an upstream it wou
         flags: JSON_THROW_ON_ERROR,
     );
 
-    // A bundle has twenty upstreams, so there is no one upstream site to name. Each set's
+    // A bundle has nineteen upstreams, so there is no one upstream site to name. Each set's
     // own homepage is under `upstream.sets.<set>.homepage`; this field is the pack's README.
     expect($config['metadata']['homepage'])->toBe('https://github.com/ichava/icon-sets-extras#readme');
 

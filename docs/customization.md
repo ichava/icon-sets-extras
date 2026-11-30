@@ -7,7 +7,7 @@ The sets style themselves differently, so the same class does not do the same th
 ## Colour
 
 Most line and glyph sets (Radix, Feather, Boxicons, TDesign, Siemens iX, Zendesk Garden, coolicons,
-Eva, Ant Design outlined and filled, Health Icons, Pepicons, CoreUI, Pinhead, MingCute, IconPark)
+Eva, Ant Design outlined and filled, Pepicons, CoreUI, Pinhead, MingCute, IconPark)
 use `currentColor` or a single fill, so a text colour utility colours them:
 
 ```blade
