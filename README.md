@@ -1,9 +1,10 @@
 # ichava/icon-sets-extras
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-extras)](https://packagist.org/packages/ichava/icon-sets-extras)
 [![Tests](https://github.com/ichava/icon-sets-extras/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-extras/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-extras/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-extras/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-extras` is not on Packagist, and installs come from the GitHub tags.
 
 The MIT badge is the package code. The icons keep their own licences, per set, in [ATTRIBUTION.md](ATTRIBUTION.md).
 
