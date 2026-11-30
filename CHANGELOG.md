@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-extras` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Changed
+
+- Synced coolicons to v5.5.0: 736 SVGs added and 65 changed, 3,836 vendored (line and fill at regular corners, of 1,918 icons in 15 style folders, 28,770 files), 44,749 SVGs in the pack. The attribution, the set config and the docs follow; the licence is unchanged at v5.5.0 (same SHA-256).
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-extras`.

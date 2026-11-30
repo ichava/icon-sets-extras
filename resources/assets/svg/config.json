@@ -519,20 +519,20 @@
           "source_path": "icons/svg"
         },
         "current_version": "5.5.0",
-        "ref": "tag v5.3.0",
+        "ref": "tag v5.5.0",
         "version_check_url": "https://api.github.com/repos/krystonschwarze/coolicons/tags",
         "license": {
           "spdx": "MIT",
           "sha256": "35d8a4a8e1793b261198949d213583904b11e3826be8618ae9b9dbc6b70f50cc",
-          "checked_at": "2026-11-12",
+          "checked_at": "2026-11-30",
           "file": "resources/assets/svg/licenses/coolicons/LICENSE",
-          "read_from": "LICENSE at tag v5.3.0"
+          "read_from": "LICENSE at tag v5.5.0"
         },
         "attribution_required": false,
         "trademarks": false,
-        "icons": 3100,
+        "icons": 3836,
         "layout": "icons/svg/{line,fill}/regular/*.svg flattened to <name>-line / <name>-fill",
-        "note": "v5.3.0 ships 1,550 icons in 15 style folders (line, fill, bulk, duotone, duocolor x regular, round, sharp): 23,250 files. Only line and fill at regular corners are vendored (3,100), to keep the bundle small; the other 13 folders are the same drawings restyled. v4 was CC-BY-4.0; v5 is MIT."
+        "note": "v5.5.0 ships 1,918 icons in 15 style folders (line, fill, bulk, duotone, duocolor x regular, round, sharp): 28,770 files. Only line and fill at regular corners are vendored (3,836), to keep the bundle small; the other 13 folders are the same drawings restyled. v4 was CC-BY-4.0; v5 is MIT."
       },
       "eva": {
         "name": "Eva Icons",
