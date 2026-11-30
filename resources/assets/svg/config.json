@@ -466,12 +466,12 @@
           "source_path": "svg"
         },
         "current_version": "4.0.0",
-        "ref": "npm @siemens/ix-icons 3.7.1",
+        "ref": "npm @siemens/ix-icons 4.0.0",
         "version_check_url": "https://registry.npmjs.org/@siemens/ix-icons/latest",
         "license": {
           "spdx": "MIT",
           "sha256": "42cb46c894aa9267307aa4985f40f44ba669e54d9b6b487960ecd24e1989213b",
-          "checked_at": "2026-11-04",
+          "checked_at": "2026-11-30",
           "file": "resources/assets/svg/licenses/siemens-ix/LICENSE.md",
           "read_from": "LICENSE.md in the npm package"
         },
@@ -782,18 +782,18 @@
           "source_path": "logos"
         },
         "current_version": "875d71c5a8e4aa90a33f8b3ea15b8945de9cc183",
-        "ref": "commit 22f03ffc4a (main; upstream has no releases)",
+        "ref": "commit 875d71c5a8 (main; upstream has no releases)",
         "version_check_url": "https://api.github.com/repos/gilbarbara/logos/commits/main",
         "license": {
           "spdx": "CC0-1.0",
           "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
-          "checked_at": "2026-11-04",
+          "checked_at": "2026-11-30",
           "file": "resources/assets/svg/licenses/svg-logos/LICENSE.txt",
-          "read_from": "LICENSE.txt at commit 22f03ffc4a"
+          "read_from": "LICENSE.txt at commit 875d71c5a8"
         },
         "attribution_required": false,
         "trademarks": true,
-        "icons": 2068,
+        "icons": 2097,
         "layout": "logos/*.svg, unchanged names"
       },
       "noto-emoji": {

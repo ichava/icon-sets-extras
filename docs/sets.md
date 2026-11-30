@@ -2,7 +2,7 @@
 
 *Reference.*
 
-`ichava/icon-sets-extras` ships **44,749 SVGs across 20 sets**, one directory each. The `Set` enum in
+`ichava/icon-sets-extras` ships **44,778 SVGs across 20 sets**, one directory each. The `Set` enum in
 `src/Enums/Set.php` is the source of truth for the list, and `resources/assets/svg/config.json`
 records each set's upstream, pinned version and licence under `upstream.sets`.
 
@@ -26,7 +26,7 @@ records each set's upstream, pinned version and licence under `upstream.sets`.
 | `game-icons` | Game Icons | 4,178 | 512×512, white on a black square | CC BY 3.0 |
 | `coreui` | CoreUI Icons Free | 562 | 512×512 line icons | CC BY 4.0 |
 | `pinhead` | Pinhead | 2,747 | 15×15 map icons | CC0-1.0 |
-| `svg-logos` | SVG Logos | 2,068 | full-colour brand logos | CC0-1.0 |
+| `svg-logos` | SVG Logos | 2,097 | full-colour brand logos | CC0-1.0 |
 | `noto-emoji` | Noto Emoji | 3,580 | colour emoji, 128×128 | Apache-2.0 |
 
 Counts measured with `find resources/assets/svg/files/<set> -name '*.svg' | wc -l`; `IconCountTest`
