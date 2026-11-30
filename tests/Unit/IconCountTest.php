@@ -34,7 +34,7 @@ function extras_count_floor(): array
         'game-icons'   => 4178,
         'coreui'       => 562,
         'pinhead'      => 2747,
-        'svg-logos'    => 2068,
+        'svg-logos'    => 2097,
         'noto-emoji'   => 3580,
     ];
 }

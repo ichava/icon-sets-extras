@@ -1,4 +1,4 @@
-<svg width="256px" height="155px" viewBox="0 0 256 155" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid">
+<svg width="256px" height="155px" viewBox="0 0 256 155" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid">
     <title>Weaviate</title>
     <defs>
         <linearGradient id="linear-gradient" x1="84.2" y1="-2328.6" x2="72.6" y2="-2442.5" gradientTransform="matrix(1.734414, 0, 0, 1.734414, -8.325185, 4206.548203)" gradientUnits="userSpaceOnUse">

@@ -781,7 +781,7 @@
           "archive_url": "https://github.com/gilbarbara/logos/archive/{version}.tar.gz",
           "source_path": "logos"
         },
-        "current_version": "22f03ffc4a652309d1fea4ade70f46e9e1d6602c",
+        "current_version": "875d71c5a8e4aa90a33f8b3ea15b8945de9cc183",
         "ref": "commit 22f03ffc4a (main; upstream has no releases)",
         "version_check_url": "https://api.github.com/repos/gilbarbara/logos/commits/main",
         "license": {
