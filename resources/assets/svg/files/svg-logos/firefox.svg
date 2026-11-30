@@ -1,4 +1,4 @@
-<svg width="256px" height="265px" viewBox="0 0 256 265" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid">
+<svg width="256px" height="265px" viewBox="0 0 256 265" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid">
   <defs>
     <linearGradient id="a" x1="70.786" y1="12.393" x2="6.447" y2="74.468" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.3067, 0, 0, 3.3067, -2.998711, -0.009424)">
       <stop offset="0.048" stop-color="#fff44f"/>

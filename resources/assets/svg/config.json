@@ -465,13 +465,13 @@
           "package": "@siemens/ix-icons",
           "source_path": "svg"
         },
-        "current_version": "3.7.1",
-        "ref": "npm @siemens/ix-icons 3.7.1",
+        "current_version": "4.0.0",
+        "ref": "npm @siemens/ix-icons 4.0.0",
         "version_check_url": "https://registry.npmjs.org/@siemens/ix-icons/latest",
         "license": {
           "spdx": "MIT",
           "sha256": "42cb46c894aa9267307aa4985f40f44ba669e54d9b6b487960ecd24e1989213b",
-          "checked_at": "2026-11-04",
+          "checked_at": "2026-11-30",
           "file": "resources/assets/svg/licenses/siemens-ix/LICENSE.md",
           "read_from": "LICENSE.md in the npm package"
         },
@@ -518,21 +518,21 @@
           "archive_url": "https://github.com/krystonschwarze/coolicons/archive/refs/tags/v{version}.tar.gz",
           "source_path": "icons/svg"
         },
-        "current_version": "5.3.0",
-        "ref": "tag v5.3.0",
+        "current_version": "5.5.0",
+        "ref": "tag v5.5.0",
         "version_check_url": "https://api.github.com/repos/krystonschwarze/coolicons/tags",
         "license": {
           "spdx": "MIT",
           "sha256": "35d8a4a8e1793b261198949d213583904b11e3826be8618ae9b9dbc6b70f50cc",
-          "checked_at": "2026-11-12",
+          "checked_at": "2026-11-30",
           "file": "resources/assets/svg/licenses/coolicons/LICENSE",
-          "read_from": "LICENSE at tag v5.3.0"
+          "read_from": "LICENSE at tag v5.5.0"
         },
         "attribution_required": false,
         "trademarks": false,
-        "icons": 3100,
+        "icons": 3836,
         "layout": "icons/svg/{line,fill}/regular/*.svg flattened to <name>-line / <name>-fill",
-        "note": "v5.3.0 ships 1,550 icons in 15 style folders (line, fill, bulk, duotone, duocolor x regular, round, sharp): 23,250 files. Only line and fill at regular corners are vendored (3,100), to keep the bundle small; the other 13 folders are the same drawings restyled. v4 was CC-BY-4.0; v5 is MIT."
+        "note": "v5.5.0 ships 1,918 icons in 15 style folders (line, fill, bulk, duotone, duocolor x regular, round, sharp): 28,770 files. Only line and fill at regular corners are vendored (3,836), to keep the bundle small; the other 13 folders are the same drawings restyled. v4 was CC-BY-4.0; v5 is MIT."
       },
       "eva": {
         "name": "Eva Icons",
@@ -781,19 +781,19 @@
           "archive_url": "https://github.com/gilbarbara/logos/archive/{version}.tar.gz",
           "source_path": "logos"
         },
-        "current_version": "22f03ffc4a652309d1fea4ade70f46e9e1d6602c",
-        "ref": "commit 22f03ffc4a (main; upstream has no releases)",
+        "current_version": "875d71c5a8e4aa90a33f8b3ea15b8945de9cc183",
+        "ref": "commit 875d71c5a8 (main; upstream has no releases)",
         "version_check_url": "https://api.github.com/repos/gilbarbara/logos/commits/main",
         "license": {
           "spdx": "CC0-1.0",
           "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
-          "checked_at": "2026-11-04",
+          "checked_at": "2026-11-30",
           "file": "resources/assets/svg/licenses/svg-logos/LICENSE.txt",
-          "read_from": "LICENSE.txt at commit 22f03ffc4a"
+          "read_from": "LICENSE.txt at commit 875d71c5a8"
         },
         "attribution_required": false,
         "trademarks": true,
-        "icons": 2068,
+        "icons": 2097,
         "layout": "logos/*.svg, unchanged names"
       },
       "noto-emoji": {
