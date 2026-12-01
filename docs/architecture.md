@@ -4,7 +4,7 @@
 
 ## What it ships
 
-44,778 SVGs from 20 sets, addressed by set -- see [Sets](sets.md). Counted from
+43,226 SVGs from 19 sets, addressed by set -- see [Sets](sets.md). Counted from
 the tracked files rather than quoted from prose:
 
 ```bash

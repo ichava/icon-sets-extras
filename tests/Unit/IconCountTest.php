@@ -27,7 +27,6 @@ function extras_count_floor(): array
         'coolicons'    => 3836,
         'eva'          => 490,
         'ant-design'   => 848,
-        'health-icons' => 1552,
         'devicon'      => 2120,
         'fluent-emoji' => 4740,
         'pepicons'     => 3825,
@@ -40,7 +39,7 @@ function extras_count_floor(): array
 }
 
 it(description: 'ships at least the vendored count in every set', closure: function () {
-    expect(extras_count_floor())->toHaveCount(20);
+    expect(extras_count_floor())->toHaveCount(19);
 
     foreach (extras_count_floor() as $set => $floor) {
         $count = 0;

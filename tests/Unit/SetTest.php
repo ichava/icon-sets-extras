@@ -10,7 +10,7 @@ it(description: 'has one case per set directory, and no other', closure: functio
     sort($dirs);
     sort($values);
 
-    expect($values)->toHaveCount(20)
+    expect($values)->toHaveCount(19)
         ->and($values)->toBe($dirs);
 });
 

@@ -30,7 +30,6 @@ enum Set: string implements IconSetVariantInterface
     case COOLICONS = 'coolicons';
     case EVA = 'eva';
     case ANT_DESIGN = 'ant-design';
-    case HEALTH_ICONS = 'health-icons';
     case DEVICON = 'devicon';
     case FLUENT_EMOJI = 'fluent-emoji';
     case PEPICONS = 'pepicons';

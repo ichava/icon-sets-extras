@@ -8,7 +8,7 @@ No registry badge: `ichava/icon-sets-extras` is not on Packagist, and installs c
 
 The MIT badge is the package code. The icons keep their own licences, per set, in [ATTRIBUTION.md](ATTRIBUTION.md).
 
-> 20 smaller open-licence icon, logo and emoji sets for the Ichava Laravel icon ecosystem: 44,778 SVGs, one directory per set, each set under its own MIT, Apache-2.0, CC0 or CC BY licence.
+> 19 smaller open-licence icon, logo and emoji sets for the Ichava Laravel icon ecosystem: 43,226 SVGs, one directory per set, each set under its own MIT, Apache-2.0, CC0 or CC BY licence.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 
@@ -24,7 +24,7 @@ composer require ichava/icon-sets-extras
 
 The service provider is discovered automatically. Core's [installation guide](https://github.com/ichava/core/blob/main/docs/installation.md) covers core's own setup.
 
-The pack is large: 44,778 files, about 117 MB of SVG. If you need one set, a set's own pack is lighter where one exists.
+The pack is large: 43,226 files, about 117 MB of SVG. If you need one set, a set's own pack is lighter where one exists.
 
 ## Quick start guide and usage
 
@@ -66,7 +66,7 @@ The full documentation lives in this repository, under `docs/`, and is indexed b
 - [Configuration](docs/configuration.md) — why this pack has no config file, and where its settings live
 - [Architecture](docs/architecture.md) — what it ships, why it is one bundle, and how a set gets in
 - [Release](docs/release.md) — how a version is cut, and when the core floor moves
-- [Sets](docs/sets.md) — the 20 sets, their sizes, styles and licences, and the `Set` enum
+- [Sets](docs/sets.md) — the 19 sets, their sizes, styles and licences, and the `Set` enum
 - [Customisation](docs/customization.md) — sizing and colour across sets that style themselves differently
 - [Attribution](docs/attribution.md) — the per-set licence terms, and what a CC BY set asks of you
 
@@ -85,4 +85,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately through
 
 The package code is MIT, © Simtabi LLC. See [LICENSE](LICENSE).
 
-The icons belong to their authors, set by set, and Simtabi LLC claims no authorship of them. Each set keeps its own licence (MIT: Radix Icons, Feather, Boxicons, TDesign Icons, Siemens iX Icons, coolicons, Eva Icons, Ant Design Icons, Devicon, Fluent Emoji; Apache-2.0: IconPark, MingCute, Zendesk Garden Icons, Noto Emoji; CC0-1.0: Health Icons, Pinhead, SVG Logos; CC BY 4.0: Pepicons, CoreUI Icons Free; CC BY 3.0: Game Icons). Every notice, and the credit the CC BY sets (Pepicons, Game Icons, CoreUI Icons Free) require, is in [ATTRIBUTION.md](ATTRIBUTION.md), which ships with the package and must accompany any copy of the icons. Devicon, SVG Logos and the Boxicons `bxl-` logos depict trademarks of their owners.
+The icons belong to their authors, set by set, and Simtabi LLC claims no authorship of them. Each set keeps its own licence (MIT: Radix Icons, Feather, Boxicons, TDesign Icons, Siemens iX Icons, coolicons, Eva Icons, Ant Design Icons, Devicon, Fluent Emoji; Apache-2.0: IconPark, MingCute, Zendesk Garden Icons, Noto Emoji; CC0-1.0: Pinhead, SVG Logos; CC BY 4.0: Pepicons, CoreUI Icons Free; CC BY 3.0: Game Icons). Every notice, and the credit the CC BY sets (Pepicons, Game Icons, CoreUI Icons Free) require, is in [ATTRIBUTION.md](ATTRIBUTION.md), which ships with the package and must accompany any copy of the icons. Devicon, SVG Logos and the Boxicons `bxl-` logos depict trademarks of their owners.
