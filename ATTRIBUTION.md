@@ -21,9 +21,9 @@ Every set was taken at a pinned version, and its licence was read at that versio
 | `iconpark` | [IconPark](https://iconpark.oceanengine.com) | ByteDance | Apache-2.0 | tag v1.4.2 (repository archived) | 2,658 |
 | `mingcute` | [MingCute](https://www.mingcute.com) | MingCute Design | Apache-2.0 | tag v4.0.0 | 4,526 |
 | `tdesign` | [TDesign Icons](https://tdesign.tencent.com) | TDesign (Tencent) | MIT | npm tdesign-icons-svg 0.4.8 | 2,358 |
-| `siemens-ix` | [Siemens iX Icons](https://ix.siemens.io) | Siemens AG | MIT | npm @siemens/ix-icons 3.7.1 | 1,490 |
+| `siemens-ix` | [Siemens iX Icons](https://ix.siemens.io) | Siemens AG | MIT | npm @siemens/ix-icons 4.0.0 | 1,490 |
 | `garden` | [Zendesk Garden Icons](https://garden.zendesk.com) | Zendesk | Apache-2.0 | npm @zendeskgarden/svg-icons 8.4.0 | 932 |
-| `coolicons` | [coolicons](https://coolicons.cool) | Kryston Schwarze | MIT | tag v5.3.0 | 3,100 |
+| `coolicons` | [coolicons](https://coolicons.cool) | Kryston Schwarze | MIT | tag v5.5.0 | 3,836 |
 | `eva` | [Eva Icons](https://akveo.github.io/eva-icons) | Akveo | MIT | npm eva-icons 1.1.3 (tag v1.1.3) | 490 |
 | `ant-design` | [Ant Design Icons](https://ant.design/components/icon) | Ant UED | MIT | npm @ant-design/icons-svg 4.6.0 (repo commit 7f2516ac91) | 848 |
 | `devicon` | [Devicon](https://devicon.dev) | konpa and the Devicon contributors | MIT | npm devicon 2.18.0 | 2,120 |
@@ -32,7 +32,7 @@ Every set was taken at a pinned version, and its licence was read at that versio
 | `game-icons` | [Game Icons](https://game-icons.net) | Lorc, Delapouite and the game-icons.net contributors | CC BY 3.0 | commit 82d948812b (master; upstream has no tags) | 4,178 |
 | `coreui` | [CoreUI Icons Free](https://icons.coreui.io) | CoreUI (creativeLabs) | CC BY 4.0 | npm @coreui/icons 3.1.0 | 562 |
 | `pinhead` | [Pinhead](https://pinhead.ink) | Wayside Mapping and the Pinhead contributors | CC0-1.0 | npm @waysidemapping/pinhead 16.26.0 | 2,747 |
-| `svg-logos` | [SVG Logos](https://svgporn.com) | Gil Barbara | CC0-1.0 | commit 22f03ffc4a (main; upstream has no releases) | 2,068 |
+| `svg-logos` | [SVG Logos](https://svgporn.com) | Gil Barbara | CC0-1.0 | commit 875d71c5a8 (main; upstream has no releases) | 2,097 |
 | `noto-emoji` | [Noto Emoji](https://fonts.google.com/noto/specimen/Noto+Color+Emoji) | Google | Apache-2.0 | tag v2026-09-24-unicode18_0 (e20cbc2bbe) | 3,580 |
 
 ## What the licences ask of you
@@ -601,7 +601,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 - **Upstream**: [https://ix.siemens.io](https://ix.siemens.io), source [github.com/siemens/ix-icons](https://github.com/siemens/ix-icons)
 - **Author**: Siemens AG
-- **Vendored**: npm @siemens/ix-icons 3.7.1; laid out as svg/*.svg, unchanged names
+- **Vendored**: npm @siemens/ix-icons 4.0.0; laid out as svg/*.svg, unchanged names
 - **Licence**: MIT, `resources/assets/svg/licenses/siemens-ix/LICENSE.md`, read from LICENSE.md in the npm package on 2026-11-04, SHA-256 `42cb46c894aa9267307aa4985f40f44ba669e54d9b6b487960ecd24e1989213b`
 
 ```text
@@ -808,10 +808,10 @@ END OF TERMS AND CONDITIONS
 
 - **Upstream**: [https://coolicons.cool](https://coolicons.cool), source [github.com/krystonschwarze/coolicons](https://github.com/krystonschwarze/coolicons)
 - **Author**: Kryston Schwarze
-- **Vendored**: tag v5.3.0; laid out as icons/svg/{line,fill}/regular/*.svg flattened to <name>-line / <name>-fill
-- **Licence**: MIT, `resources/assets/svg/licenses/coolicons/LICENSE`, read from LICENSE at tag v5.3.0 on 2026-11-12 (unchanged since v5.2.0), SHA-256 `35d8a4a8e1793b261198949d213583904b11e3826be8618ae9b9dbc6b70f50cc`
+- **Vendored**: tag v5.5.0; laid out as icons/svg/{line,fill}/regular/*.svg flattened to <name>-line / <name>-fill
+- **Licence**: MIT, `resources/assets/svg/licenses/coolicons/LICENSE`, read from LICENSE at tag v5.5.0 on 2026-11-30 (unchanged since v5.2.0), SHA-256 `35d8a4a8e1793b261198949d213583904b11e3826be8618ae9b9dbc6b70f50cc`
 
-v5.3.0 ships 1,550 icons in 15 style folders (line, fill, bulk, duotone, duocolor x regular, round, sharp): 23,250 files. Only line and fill at regular corners are vendored (3,100), to keep the bundle small; the other 13 folders are the same drawings restyled. v4 was CC-BY-4.0; v5 is MIT.
+v5.5.0 ships 1,918 icons in 15 style folders (line, fill, bulk, duotone, duocolor x regular, round, sharp): 28,770 files. Only line and fill at regular corners are vendored (3,836), to keep the bundle small; the other 13 folders are the same drawings restyled. v4 was CC-BY-4.0; v5 is MIT.
 
 ```text
 MIT License
@@ -1799,8 +1799,8 @@ express Statement of Purpose.
 
 - **Upstream**: [https://svgporn.com](https://svgporn.com), source [github.com/gilbarbara/logos](https://github.com/gilbarbara/logos)
 - **Author**: Gil Barbara
-- **Vendored**: commit 22f03ffc4a (main; upstream has no releases); laid out as logos/*.svg, unchanged names
-- **Licence**: CC0-1.0, `resources/assets/svg/licenses/svg-logos/LICENSE.txt`, read from LICENSE.txt at commit 22f03ffc4a on 2026-11-04, SHA-256 `36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673`
+- **Vendored**: commit 875d71c5a8 (main; upstream has no releases); laid out as logos/*.svg, unchanged names
+- **Licence**: CC0-1.0, `resources/assets/svg/licenses/svg-logos/LICENSE.txt`, read from LICENSE.txt at commit 875d71c5a8 on 2026-11-30, SHA-256 `36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673`
 
 **Trademarks.** Logos in this set depict trademarks of their owners. The licence covers the drawings, not the marks: using a logo is governed by its owner's brand rules, and implies no endorsement.
 

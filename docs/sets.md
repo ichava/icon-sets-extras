@@ -2,7 +2,7 @@
 
 *Reference.*
 
-`ichava/icon-sets-extras` ships **42,461 SVGs across 19 sets**, one directory each. The `Set` enum in
+`ichava/icon-sets-extras` ships **43,226 SVGs across 19 sets**, one directory each. The `Set` enum in
 `src/Enums/Set.php` is the source of truth for the list, and `resources/assets/svg/config.json`
 records each set's upstream, pinned version and licence under `upstream.sets`.
 
@@ -16,7 +16,7 @@ records each set's upstream, pinned version and licence under `upstream.sets`.
 | `tdesign` | TDesign Icons | 2,358 | 24×24 | MIT |
 | `siemens-ix` | Siemens iX Icons | 1,490 | mixed sizes | MIT |
 | `garden` | Zendesk Garden Icons | 932 | 16×16 and 12×12 | Apache-2.0 |
-| `coolicons` | coolicons | 3,100 | 24×24, line and fill (regular corners) | MIT |
+| `coolicons` | coolicons | 3,836 | 24×24, line and fill (regular corners) | MIT |
 | `eva` | Eva Icons | 490 | 24×24, fill and outline | MIT |
 | `ant-design` | Ant Design Icons | 848 | 1024×1024, outlined, filled and two-tone | MIT |
 | `devicon` | Devicon | 2,120 | 128×128 logos; original, plain, line and wordmark | MIT |
@@ -25,7 +25,7 @@ records each set's upstream, pinned version and licence under `upstream.sets`.
 | `game-icons` | Game Icons | 4,178 | 512×512, white on a black square | CC BY 3.0 |
 | `coreui` | CoreUI Icons Free | 562 | 512×512 line icons | CC BY 4.0 |
 | `pinhead` | Pinhead | 2,747 | 15×15 map icons | CC0-1.0 |
-| `svg-logos` | SVG Logos | 2,068 | full-colour brand logos | CC0-1.0 |
+| `svg-logos` | SVG Logos | 2,097 | full-colour brand logos | CC0-1.0 |
 | `noto-emoji` | Noto Emoji | 3,580 | colour emoji, 128×128 | Apache-2.0 |
 
 Counts measured with `find resources/assets/svg/files/<set> -name '*.svg' | wc -l`; `IconCountTest`
@@ -48,7 +48,7 @@ level: one directory per contributor, because its licence asks for each contribu
 
 ## What was left out
 
-- **Size subsets.** coolicons ships its line and fill styles at regular corners (3,100 of 23,250);
+- **Size subsets.** coolicons ships its line and fill styles at regular corners (3,836 of 28,770);
   Fluent Emoji ships Flat and High Contrast and not the 132 MB Color style; CoreUI ships the free set, not its brand logos or flags.
 - **Unverifiable files.** 170 Noto Emoji SVGs declare an internal DTD, which the sanitiser cannot
   parse, so they are not shipped.

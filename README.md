@@ -1,13 +1,14 @@
 # ichava/icon-sets-extras
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-extras)](https://packagist.org/packages/ichava/icon-sets-extras)
 [![Tests](https://github.com/ichava/icon-sets-extras/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-extras/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-extras/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-extras/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+No registry badge: `ichava/icon-sets-extras` is not on Packagist, and installs come from the GitHub tags.
+
 The MIT badge is the package code. The icons keep their own licences, per set, in [ATTRIBUTION.md](ATTRIBUTION.md).
 
-> 19 smaller open-licence icon, logo and emoji sets for the Ichava Laravel icon ecosystem: 42,461 SVGs, one directory per set, each set under its own MIT, Apache-2.0, CC0 or CC BY licence.
+> 19 smaller open-licence icon, logo and emoji sets for the Ichava Laravel icon ecosystem: 43,226 SVGs, one directory per set, each set under its own MIT, Apache-2.0, CC0 or CC BY licence.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 
@@ -23,7 +24,7 @@ composer require ichava/icon-sets-extras
 
 The service provider is discovered automatically. Core's [installation guide](https://github.com/ichava/core/blob/main/docs/installation.md) covers core's own setup.
 
-The pack is large: 42,461 files, about 117 MB of SVG. If you need one set, a set's own pack is lighter where one exists.
+The pack is large: 43,226 files, about 117 MB of SVG. If you need one set, a set's own pack is lighter where one exists.
 
 ## Quick start guide and usage
 

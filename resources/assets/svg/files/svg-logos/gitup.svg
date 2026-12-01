@@ -1,4 +1,4 @@
-<svg width="256px" height="256px" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid">
+<svg width="256px" height="256px" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid">
     <defs>
         <filter x="-50%" y="-50%" width="200%" height="200%" id="filter-1">
             <feMorphology/>

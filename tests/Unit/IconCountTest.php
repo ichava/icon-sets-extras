@@ -24,7 +24,7 @@ function extras_count_floor(): array
         'tdesign'      => 2358,
         'siemens-ix'   => 1490,
         'garden'       => 932,
-        'coolicons'    => 3100,
+        'coolicons'    => 3836,
         'eva'          => 490,
         'ant-design'   => 848,
         'devicon'      => 2120,
@@ -33,7 +33,7 @@ function extras_count_floor(): array
         'game-icons'   => 4178,
         'coreui'       => 562,
         'pinhead'      => 2747,
-        'svg-logos'    => 2068,
+        'svg-logos'    => 2097,
         'noto-emoji'   => 3580,
     ];
 }
