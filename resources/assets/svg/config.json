@@ -12,7 +12,7 @@
       "bundle",
       "open-source"
     ],
-    "version": "0.1.0",
+    "version": "0.1.1",
     "upstream_version": "per set: upstream.sets.<set>.current_version",
     "type": "bulk",
     "kind": "icon",
